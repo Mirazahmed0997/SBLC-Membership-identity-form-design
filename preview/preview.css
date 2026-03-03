@@ -151,6 +151,9 @@
     .form-paper {
         padding: 10px;
     }
+     .note-box {
+      top: 200px;
+    }
 
     .fields {
     margin-top: 200px; 
