@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <title>সদস্যের পরিচয় পত্রের ফরম</title>
+  <link rel="stylesheet" href="style.css">
+
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+  <button onclick="printForm()" class="print-btn">Print Form</button>
+
+  <div class="form-container">
+    <div class="form-paper">
+
+      <h1 class="title">সদস্যের পরিচয় পত্রের ফরম</h1>
+      <h3 class="subtitle">বিধি ৩৩(২) ধারা</h3>
+      <h4 class="subtitle2">(কেন্দ্রীয় ও জাতীয় সমিতির জন্য)</h4>
+
+      <div class="society-name">
+        <input class="line" />
+        সমবায় সমিতি লিঃ
+      </div>
+
+      <div class="society-sub">
+        (পরিচালনাকারী সদস্য সমিতির নাম)
+      </div>
+
+     
+      <div class="note-box-fields">
+        <div class="note-box">
+          সমিতির সভাপতি বা নিবন্ধ কর্তৃপক্ষ কর্তৃক স্বাক্ষরিত এবং জেলা বা
+          উপজেলা সমবায় অফিসার কর্তৃক প্রত্যায়িত এক কপি ছবি সংযুক্ত করিতে
+          হইবে।
+        </div>
+      </div>
+
+     
+      <div class="fields">
+
+        <div class="field">
+          <span>০১. সদস্যের নাম :</span>
+          <input class="line" />
+        </div>
+
+        <div class="field">
+          <span>০২. পিতা/স্বামীর নাম :</span>
+          <input class="line" />
+        </div>
+
+        <div class="field">
+          <span>০৩. মাতার নাম :</span>
+          <input class="line" />
+        </div>
+
+        <div class="field">
+          <span>০৪. পূর্ণ ঠিকানা :</span>
+          <input class="line" />
+          <input class="line" />
+        </div>
+
+        <div class="field">
+          <span>০৫. মোবাইল নাম্বার :</span>
+          <input class="line" />
+        </div>
+
+        <div class="field">
+          <span>০৬. সদস্য রেজিস্টার সদস্য নম্বর :</span>
+          <input class="line" />
+        </div>
+
+      </div>
+
+    
+      <div class="paragraph">
+        ০৭. এই পরিচয়পত্র ধারী ব্যক্তি বাংলাদেশ জাতীয় সমবায় ইউনিয়ন,
+        সমবায় ব্যাংক ভবন (৮ম তলা), ৯-ডি, মতিঝিল বা/এ, ঢাকা-১০০ এর সদস্য
+        পদে আবেদন করার ক্ষমতা প্রাপ্ত।
+      </div>
+
+     
+   <form id="memberForm">
+
+  <div class="signature">
+    <div class="signature-title">সদস্যের স্বাক্ষর :</div>
+
+    <div class="signature-lines">
+      <div>
+        (০১) 
+        <input type="file" name="sig1" accept=".png,.jpg,.jpeg" required />
+        (png/jpg/jpeg)
+      </div>
+
+      <div>
+        (০২) 
+        <input type="file" name="sig2" accept=".png,.jpg,.jpeg" required />
+        (png/jpg/jpeg)
+      </div>
+
+      <div>
+        (০৩) 
+        <input type="file" name="sig3" accept=".png,.jpg,.jpeg" required />
+        (png/jpg/jpeg)
+      </div>
+    </div>
+  </div>
+
+</form>
+
+    
+      <div class="footer">
+        <div>
+          প্রত্যায়ন <br />
+          জেলা বা উপজেলা সমবায় অফিসারের <br />
+          স্বাক্ষর ও সিল
+           
+        </div>
+
+        <div>
+          প্রতিনিধিত্ব প্রেরণকারী সমিতির <br />
+          সভাপতি বা নিবন্ধ কর্তৃপক্ষ কর্তৃক <br />
+          স্বাক্ষর ও সিল।
+        </div>
+      </div>
+
+    </div>
+
+    
+ 
+  </div>
+
+<script>
+function printForm() {
+  window.print();
+}
+</script>
+
+
+</body>
+</html>
