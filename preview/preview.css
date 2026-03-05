@@ -62,12 +62,33 @@
        margin-top: 180px; 
     }
 
+    .fields {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+.field {
+  display: flex;
+  align-items: flex-start;
+}
+
+.label {
+  display: inline-block;
+  width: 250px;
+  
+}
+
+.value {
+  flex: 1;
+}
+
     .field {
-      margin: 20px 0;
+      margin: 10px 0;
       text-align: left;
       display: flex;
       align-items: center;
-      gap: 5px;
+    
     }
 
     .field span {

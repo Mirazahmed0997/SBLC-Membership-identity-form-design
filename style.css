@@ -41,10 +41,7 @@
       font-size: 14px;
     }
 
-    /* .note-box-fields {
-      margin-top: 20%;
-      margin-bottom: 10%;
-    } */
+ 
 
     .note-box {
       position: absolute;
@@ -58,12 +55,32 @@
       line-height: 1.8;
     }
 
+
+    .field {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.label {
+  display: inline-block;
+  width: 200px;
+}
+
+.colon {
+  width: 10px;
+  text-align: center;
+}
+
+.line {
+  flex: 1; 
+  padding: 5px;
+}
     .fields {
        margin-top: 180px; 
     }
 
     .field {
-      margin: 40px 0;
       text-align: left;
       display: flex;
       align-items: center;
